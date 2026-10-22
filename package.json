@@ -20,21 +20,26 @@
     "clsx": "^2.1.1",
     "date-fns": "^3.6.0",
     "lucide-react": "^0.453.0",
-    "next": "^14.2.5",
-    "react": "^18.2.0",
+    "next": "15.5.28",
+    "react": "19.1.10",
     "react-chartjs-2": "^5.2.0",
-    "react-dom": "^18.2.0",
+    "react-dom": "19.1.10",
     "tailwind-merge": "^2.5.2"
   },
   "devDependencies": {
     "@types/node": "^20.11.30",
-    "@types/react": "^18.2.74",
-    "@types/react-dom": "^18.2.24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
     "autoprefixer": "^10.4.19",
     "postcss": "^8.4.35",
     "tailwindcss": "^3.4.13",
     "typescript": "^5.6.2"
   },
   "@shadcn/ui:enabled": "true",
-  "@shadcn/ui:components": "button,card,input,slider,switch,label,toggle-group,separator"
+  "@shadcn/ui:components": "button,card,input,slider,switch,label,toggle-group,separator",
+  "overrides": {
+    "next": {
+      "postcss": "8.5.31"
+    }
+  }
 }
